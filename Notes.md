@@ -1,3 +1,6 @@
+* Serial communication:
+    * 10473 baud (which is a divisor of 11 on 115200), 8 data bits, 1 stop bit, no parity
+
 * Telemetry/diagnostics:
     * Tester sends `02`
     * ECU responds with negation of cmd byte (`FD`), followed by a 68-byte frame, followed by an 8-bit checksum byte. Looks like checksum byte might actually be a complement to get to FF.
