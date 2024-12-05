@@ -1,5 +1,7 @@
 * Serial communication:
     * 10473 baud (which is a divisor of 11 on 115200), 8 data bits, 1 stop bit, no parity
+    * DOSBox default settings will not work for serial communication - EMSAN1.EXE used fixed retry loops that will time-out before DOSBox can move an incoming bytes from the IP stack into the serial receive buffer. Set cycles=1000, and set up the port for TCP comms:
+        * serial1=nullmodem server:127.0.0.1 port:5555 transparent:1
 
 * Telemetry/diagnostics:
     * Tester sends `02`
