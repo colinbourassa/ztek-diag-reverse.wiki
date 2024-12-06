@@ -19,7 +19,27 @@
 * ECU memory locations
     * 0003: Speed sensor, bit 0 clear == low, bit 0 set == high
     * 0015: Synch sensor, bit 0 clear == low, bit 0 set == high
-    * 108B: fault bits
+    * 0066-0067: 16-bit throttle pot voltage, 0000 == 0 mV, FFFF == 5005 mV
+    * 00F0: Fault codes
+        * Bit 3: Road speed input
+        * Bit 2: Idle speed valve
+        * Bit 1: Air conditioning relay drive
+        * Bit 0: Fan relay drive
+    * 00F1: Fault codes
+        * Bit 7: B-Bank boost control valve
+        * Bit 6: A-Bank pressure fault
+        * Bit 5: B-Bank pressure fault
+        * Bit 4: Pressure imbalance between banks
+    * 1086: Fault codes
+        * Bit 3: Road speed input
+        * Bit 2: Idle speed valve
+        * Bit 1: Air conditioning relay drive
+        * Bit 0: Fan relay drive
+    * 1087: Fault codes
+        * Bit 7: B-Bank boost control valve
+        * Bit 6: A-Bank pressure fault
+        * Bit 5: B-Bank pressure fault
+        * Bit 4: Pressure imbalance between banks
     * 109E: Write AA to save trim value
     * A002: 13 bytes of "data identification". The first 10 bytes are interpreted as ASCII, and the last three as a three numeric values (which are displayed hyphen-separated in the SW). Immediately followed by 78 bytes of "additional information" in ASCII.
     * FFD7: 13 bytes of "program identification". Same format as the "data identification" at A002.
