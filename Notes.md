@@ -64,6 +64,7 @@
     * 23: A-Bank lambda sensor voltage, 00 == 0.0V, FF == 5.0V
     * 24: B-Bank lambda sensor voltage, 00 == 0.0V, FF == 5.0V
     * 29: B-Bank manifold depression, 00 == 133 mBar, FF == 2093 mBar
+    * 2D-2E: B-Bank ignition advance, 0000 == 40.0 deg, 0080 == 34.2 deg, 0180 == 22.5 deg, 
     * 30-31: 16-bit B-bank injector opening time, 1 uS per LSB
     * 32: A-Bank boost valve mark/space
     * 33: B-Bank boost valve mark/space
