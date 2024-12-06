@@ -19,6 +19,8 @@
     * It might make sense for the ECU to echo command bytes as their negation (requiring the PC to negate the received echo byte before comparing it to the previously sent byte), but it looks like the software is actually negating *all* bytes received from the ECU, even when they just represent ECU memory contents. This suggests that perhaps the ECU is always sending the negation of the intended value, either to obfuscate the interface or just as a result of the transceiver design.
 
 * ECU memory locations
+    * 0003: Speed sensor, bit 0 clear == low, bit 0 set == high
+    * 0015: Synch sensor, bit 0 clear == low, bit 0 set == high
     * 108B: fault bits
     * 109E: Write AA to save trim value
 
