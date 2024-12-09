@@ -45,11 +45,12 @@
     * FFD7: 13 bytes of "program identification". Same format as the "data identification" at A002.
 
 * Data frame locations
-    * 00: Throttle pot, 20mV per LSB
-    * 02: A-Bank manifold depression, 8 mBar per LSB, 00 == 133 mBar
+    * 00-01: Throttle pot, 0.078125 mV per LSB (total range: 0 to 5119.9 mV)
+    * 02: A-Bank manifold depression. mBar = ((val * 5.7645) + 100) / 0.750062
     * 04: A-Bank air temperature, <0C == short circuit, 0C == 152 deg C, FC == -44 deg C, >FC == open circuit
     * 05: B-Bank air temperature, <0C == short circuit, 0C == 152 deg C, FC == -44 deg C, >FC == open circuit
     * 0A: Battery voltage, 00 == 0.0V, FF = 24.0V
+    * 0D-0E: Engine speed pulsewidth? (Divide into 2000000?)
     * 13-14: 16-bit A-bank injector opening time, 1 uS per LSB
     * 1B-1C: Purge flow
     * 20: Trigger disc status
@@ -63,6 +64,7 @@
     * 22: Setting bit 7 (0x80) causes the engine speed to appear as "STOPPED", the ignition advance fields to be populated (with 0 deg for now), and the Trigger Disc Status to be blank.
     * 23: A-Bank lambda sensor voltage, 00 == 0.0V, FF == 5.0V
     * 24: B-Bank lambda sensor voltage, 00 == 0.0V, FF == 5.0V
+    * 27: Road speed. Divide by 2.20 for MPH.
     * 29: B-Bank manifold depression, 00 == 133 mBar, FF == 2093 mBar
     * 2D-2E: B-Bank ignition advance, 0000 == 40.0 deg, 0080 == 34.2 deg, 0180 == 22.5 deg, 
     * 30-31: 16-bit B-bank injector opening time, 1 uS per LSB
