@@ -52,7 +52,7 @@
     * 0A: Battery voltage, 00 == 0.0V, FF = 24.0V
     * 0D-0E: Engine speed pulsewidth? (Divide into 2000000?)
     * 13-14: 16-bit A-bank injector opening time, 1 uS per LSB
-    * 1B-1C: Purge flow
+    * 1B-1C: Purge flow. Percentage = (value / 25600) * 100
     * 20: Trigger disc status
         * All bits clear: Speed/synch OK
         * Bit 0 set: Synch pulse every speed pulse
