@@ -47,6 +47,7 @@
 * Data frame locations
     * 00-01: Throttle pot, 0.078125 mV per LSB (total range: 0 to 5119.9 mV)
     * 02: A-Bank manifold depression. mBar = ((val * 5.7645) + 100) / 0.750062
+    * 03: Coolant temperature, <0C == short circuit, >FC == open circuit, use transfer function for other values
     * 04: A-Bank air temperature, <0C == short circuit, >FC == open circuit, use transfer function for other values
     * 05: B-Bank air temperature, <0C == short circuit, >FC == open circuit, use transfer function for other values
     * 0A: Battery voltage, 00 == 0.0V, FF = 24.0V
