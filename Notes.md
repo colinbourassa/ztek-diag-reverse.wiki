@@ -49,6 +49,10 @@
     * 02: A-Bank manifold depression. mBar = ((val * 5.7645) + 100) / 0.750062
     * 04: A-Bank air temperature, <0C == short circuit, 0C == 152 deg C, FC == -44 deg C, >FC == open circuit
     * 05: B-Bank air temperature, <0C == short circuit, 0C == 152 deg C, FC == -44 deg C, >FC == open circuit
+        * Temperature transfer function for degrees C:
+```math
+\frac{3543}{\ln\left(\frac{\frac{\left(x\cdot1.2\right)}{\left(256-x\right)}}{2.5}\right)+12.09215}-273
+```
     * 0A: Battery voltage, 00 == 0.0V, FF = 24.0V
     * 0D-0E: Engine speed pulsewidth? (Divide into 2000000?)
     * 13-14: 16-bit A-bank injector opening time, 1 uS per LSB
