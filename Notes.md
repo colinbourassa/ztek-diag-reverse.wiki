@@ -73,7 +73,6 @@
     * 32: A-Bank boost valve mark/space
     * 33: B-Bank boost valve mark/space
     * 3C: Idle speed valve status, 00 == enabled, nonzero == disabled
-    * 3F-41: Engine speed (TODO: determine format)
 
 ### Temperature transfer function for degrees C:
 ```math
