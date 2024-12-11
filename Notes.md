@@ -40,6 +40,7 @@
         * Bit 6: A-Bank pressure fault
         * Bit 5: B-Bank pressure fault
         * Bit 4: Pressure imbalance between banks
+    * 108B: Zero when no faults are present; nonzero when faults are present
     * 109E: Write AA to save trim value
     * A002: 13 bytes of "data identification". The first 10 bytes are interpreted as ASCII, and the last three as a three numeric values (which are displayed hyphen-separated in the SW). Immediately followed by 78 bytes of "additional information" in ASCII.
     * FFD7: 13 bytes of "program identification". Same format as the "data identification" at A002.
